@@ -9,9 +9,6 @@ void setup(){
 
 void draw(){
   background(0);
-<<<<<<< Updated upstream
-  //test
-=======
   yes.move();
->>>>>>> Stashed changes
+
 }
