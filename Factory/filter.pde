@@ -7,8 +7,6 @@ float posX1;
 // 1 = leftmost (x 44-148)
 // 2 = middle (x 148-252)
 // 3 = rightmost (x 252-356)
-int selectedFilter;
-  
 
 void move(){
   rectMode(CORNERS);
