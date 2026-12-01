@@ -1,6 +1,7 @@
 //Object Oriented Game Assignment
 //Due December 9th 2026
 movingFilter yes = new movingFilter();
+ArrayList<thing>things;
 float objectPosY;
 
 //selectedFilter variable
@@ -16,7 +17,7 @@ int bestScore;
 
 void setup(){
   size(400,400);
-  
+  things = new ArrayList<thing>();
 }
 
 void draw(){
@@ -27,6 +28,9 @@ void draw(){
   //(as long as you don't close the program)
   if (score > bestScore){
     bestScore = score;
+  }
+  for(int i=0;i<things.size;i++){
+    
   }
   println(millis());
 }

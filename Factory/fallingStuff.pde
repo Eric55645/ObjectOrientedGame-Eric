@@ -17,7 +17,12 @@ class thing{
  void fall(){
   pos = new PVector(200,0);
   vel = new PVector(0,0);
-  acc = new PVector(0,-1);
+  acc = new PVector(0,1);
+  vel.y=vel.y+acc.y;
+  pos.y=pos.y+vel.y;
+  fill(255);
+  ellipse(pos.x,pos.y,50,50);
+  
  }
   
   
