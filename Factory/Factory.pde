@@ -1,9 +1,11 @@
 //Object Oriented Game Assignment
 //Due December 9th 2026
 movingFilter yes = new movingFilter();
-ArrayList<thing>things;
+ArrayList<Thing>things;
 float objectPosY;
-
+int randomTimerGoal = 60;
+int timer;
+int thingCount = 0;
 //selectedFilter variable
 // 0 = no filter (edges)
 // 1 = leftmost (x 44-148)
@@ -17,11 +19,12 @@ int bestScore;
 
 void setup(){
   size(400,400);
-  things = new ArrayList<thing>();
+  things = new ArrayList<Thing>();
 }
 
 void draw(){
   background(0);
+  timer++;
   yes.move();
   //highscore
   //if your points exceed the high score points then it records it 
@@ -29,8 +32,14 @@ void draw(){
   if (score > bestScore){
     bestScore = score;
   }
-  for(int i=0;i<things.size;i++){
-    
+  for(int i=0;i<things.size();i++){
+    Thing test  = things.get(i);
+    test.fall();
   }
-  println(millis());
+  //randomized timer
+  //spawns a new falling thing every 10-15 seconds
+  if(timer >=randomTimerGoal){
+    things.add(new Thing());
+    randomTimerGoal=round(random(10,15)*60);
+  }
 }

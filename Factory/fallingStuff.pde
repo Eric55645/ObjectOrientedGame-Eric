@@ -9,20 +9,26 @@ int thingType;
 
 
 //john carpenter
-class thing{
+class Thing{
   //assignment requirement
   //position, velocity, acceleration PVectors
   PVector pos,vel,acc;
   
- void fall(){
+  Thing(){
   pos = new PVector(200,0);
   vel = new PVector(0,0);
-  acc = new PVector(0,1);
+  acc = new PVector(0,0.1);
+    
+  }
+  
+ void fall(){
   vel.y=vel.y+acc.y;
   pos.y=pos.y+vel.y;
   fill(255);
   ellipse(pos.x,pos.y,50,50);
   
+
+
  }
   
   
