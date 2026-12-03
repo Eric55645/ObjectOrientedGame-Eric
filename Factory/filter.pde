@@ -10,6 +10,7 @@ float posX1;
 
 void move(){
   rectMode(CORNERS);
+  fill(255);
   rect(44+mouseX-200,262, 356+mouseX-200,330);
   //checks which filter the objects are going to fall into
   if ((mouseX>0)&&(mouseX<44)||(mouseX>356)&&(mouseX<400)){

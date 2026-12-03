@@ -25,7 +25,6 @@ void setup(){
 void draw(){
   background(0);
   timer++;
-  yes.move();
   //highscore
   //if your points exceed the high score points then it records it 
   //(as long as you don't close the program)
@@ -34,12 +33,14 @@ void draw(){
   }
   for(int i=0;i<things.size();i++){
     Thing test  = things.get(i);
-    test.fall();
+    test.display();
   }
   //randomized timer
   //spawns a new falling thing every 10-15 seconds
   if(timer >=randomTimerGoal){
     things.add(new Thing());
-    randomTimerGoal=round(random(10,15)*60);
+    randomTimerGoal=round(random(2,7)*60);
+    timer =0;
   }
+  yes.move();
 }
