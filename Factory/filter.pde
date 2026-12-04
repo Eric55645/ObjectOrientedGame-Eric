@@ -25,6 +25,5 @@ void move(){
   if((mouseX>252)&&(mouseX<356)){
     selectedFilter=3;
   }
-  println(selectedFilter);
 }
 }

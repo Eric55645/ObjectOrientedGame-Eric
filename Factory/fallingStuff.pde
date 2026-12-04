@@ -6,7 +6,7 @@
 //3 is sorted into the right (nut)
 
 int thingType;
-
+boolean bugfix=false;
 
 //john carpenter
 class Thing{
@@ -46,15 +46,30 @@ class Thing{
   ellipse(pos.x,pos.y,50,50);
   }
   
-
-
-
+  
+ //filtering
+ //had to add "bugfix" variable since it spammed points when you got one in lol
+ if(pos.y>=262&&pos.y<=280){
+   if(thingType==selectedFilter){
+     if(bugfix==false){
+     bugfix=true;
+     score++;
+     things.remove(0);
+     }
+     else{
+     }
+   }
+   else{
+     gameOver=true;
+     things.remove(0);
+     println("Game over!");
+     println("Press anywhere to restart!");
+   }
+ }
  }
 
-void reachFilter(){
-  //filter y: 262
   
-}
+
   
   
   
