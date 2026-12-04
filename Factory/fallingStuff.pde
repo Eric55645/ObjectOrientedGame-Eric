@@ -6,6 +6,8 @@
 //3 is sorted into the right (nut)
 
 int thingType;
+
+//prevents the score from going up every frame
 boolean bugfix=false;
 
 //john carpenter
